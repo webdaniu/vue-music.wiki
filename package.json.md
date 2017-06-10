@@ -1,4 +1,4 @@
- "devDependencies": {
+` "devDependencies": {
     "stylus": "^0.54.5",
     "style-loader": "^2.1.1"
 },
@@ -8,4 +8,4 @@
   },
 "devDependencies": {
     "babel-polyfill": "^6.2.0",  //布丁，，对es6的api做一些转义
- }
+ }`
